@@ -1,6 +1,9 @@
 # VolatilityAI
 
-**AI-Powered Memory Forensics Companion for Volatility3**
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/allsmog/VolatilityAI)](https://github.com/allsmog/VolatilityAI/releases)
+
+**Memory forensics toolkit for Volatility 3**
 
 VolatilityAI combines [Volatility3](https://github.com/volatilityfoundation/volatility3)
 memory forensics with deterministic DFIR rules and grounded LLM analysis.
@@ -8,6 +11,8 @@ It automates triage, validates findings against real plugin evidence, and
 keeps investigation sessions available for timelines, diffs, and follow-up.
 
 ![VolatilityAI social preview](docs/social-preview.png)
+
+[Project overview](https://allsmog.github.io/projects/volatilityai/) · [Quick start](#quick-start)
 
 ## At a glance
 
